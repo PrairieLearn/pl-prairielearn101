@@ -5,5 +5,8 @@
   "set": "Sample",
   "number": "2",
   "accessControl": [],
-  "zones": [{ "questions": [{ "id": "Openidea", "autoPoints": 1 }] }]
+  "zones": [
+    { "questions": [{ "id": "Openidea", "autoPoints": 1 }] },
+    { "questions": [{ "id": "y86SimWorkspace", "autoPoints": 1 }] }
+  ]
 }
