@@ -1,0 +1,8 @@
+{
+  "uuid": "60a05aec-6793-4007-9658-7d61516883b2",
+  "title": "Openidea Workspace",
+  "topic": "Support",
+  "type": "v3",
+  "workspaceOptions": { "image": "jonatanschroeder/workspace-openidea-java" },
+  "copiedFrom": "5def6ade-93c9-428e-9a38-8f6e969a6744/19571f10-84ec-4b2c-ab93-453878db3403/Openidea"
+}
