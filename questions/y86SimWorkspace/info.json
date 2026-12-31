@@ -1,0 +1,8 @@
+{
+  "uuid": "78c38f77-19f6-4f3f-b49d-6d973ab6324e",
+  "title": "Y86 Simulator Workspace",
+  "topic": "Default",
+  "type": "v3",
+  "workspaceOptions": { "image": "jonatanschroeder/workspace-y86-simulator:latest" },
+  "copiedFrom": "32986b3b-98a1-4eee-92ac-9f87965bab4d/01645e93-98f1-4f13-8d2f-34b6d5343218/y86SimWorkspace"
+}
